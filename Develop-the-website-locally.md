@@ -9,6 +9,6 @@ This note explains how to develop the website locally. The site is based on [11t
 
 1. Clone and run `npm install` in the project folder.
 
-## Develop
+## Development
 
 1. Run `npx @11ty/eleventy --serve` to fire up the development server and start developing. Website will reload after every change.
