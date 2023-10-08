@@ -26,14 +26,11 @@ tags:
 <img src='{{ "/static/img/semanticClimate_breakout_03.jpeg" | url }}'>
 
 ```
+
 To this, you can add the images using this HTML code: 
 
 ```
-<img src='{{ "/static/img/semanticClimate_breakout_01.jpeg" | url }}'>
+<img src='{{ "/static/img/semanticClimate_breakout_02.jpeg" | url }}'>
 ```
 
 The syntax shown rewrites the path for the local and the GitHub environment.
-
-
-## Climate Knowledge Hunt Hackathon May Edition 2023 Report 
-Here's how the page would look like: https://semanticclimate.org/p/en/posts/climate_knowledge_hunt_event_may_23_report/
