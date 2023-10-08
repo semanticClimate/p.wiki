@@ -21,14 +21,18 @@ tags:
 
 
 ## Hack session
-<img src = /p/static/img/semanticClimate_breakout_01.jpeg>
-<img src = /p/static/img/semanticClimate_breakout_02.jpeg>
+
+<img src='{{ "/static/img/semanticClimate_breakout_01.jpeg" | url }}'>
+<img src='{{ "/static/img/semanticClimate_breakout_03.jpeg" | url }}'>
+
 ```
 To this, you can add the images using this HTML code: 
+
 ```
-<img src = /p/static/img/semanticClimate_breakout_02.jpeg>
+<img src='{{ "/static/img/semanticClimate_breakout_01.jpeg" | url }}'>
 ```
-Please make sure to give the full path with a forward slash. That's it!
+
+The syntax shown rewrites the path for the local and the GitHub environment.
 
 
 ## Climate Knowledge Hunt Hackathon May Edition 2023 Report 
