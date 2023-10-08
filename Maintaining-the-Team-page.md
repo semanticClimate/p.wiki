@@ -11,6 +11,6 @@ The following locations in the project are relevant for maintaining the Team pag
 
 ## Adding and updating members
 
-1. Add an member's image to the mentioned folder.
+1. Add a member's image to the mentioned folder.
 1. Add a list element in the JSON structure by copying an existing one.
 1. Update the fields as you wish. For the time stamp in `start` and `end` use https://www.epochconverter.com/ and multiply the time stamp by 1000. Members in every section are sorted achronologically by the `end` date. This is done in the for loops of `team.njk`.
