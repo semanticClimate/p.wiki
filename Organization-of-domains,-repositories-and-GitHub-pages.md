@@ -28,5 +28,8 @@ semanticClimate makes use of GitHub pages to deploy content to the web. This sit
 - In the next step the contents of this folder are being deployed to GitHub webspace under the path `/p`.
 - This action runs whenever someone changes files in the `main` branch of the repo `p`.
 
+## Custom domain
+
+- tbd
 
 
