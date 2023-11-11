@@ -1,4 +1,4 @@
-semanticClimate makes use of a GitHub pages to deploy content to the web. This site explains settings, workflows, strategies and motivations.
+semanticClimate makes use of GitHub pages to deploy content to the web. This site explains settings, workflows, strategies and motivations.
 
 ## General information on using GitHub pages for this project
 
