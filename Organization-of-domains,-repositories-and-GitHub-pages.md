@@ -8,6 +8,9 @@ semanticClimate makes use of a GitHub pages to deploy content to the web. This s
 
 ## Strategies for semanticClimate
 
-- There is no relevant content in the repository [semanticclimate.github.io](https://github.com/semanticClimate/semanticClimate.github.io) except for the [`index.html`](https://github.com/semanticClimate/semanticClimate.github.io/blob/main/index.html#L7) that forwards the request to [a dedicated repository called "p" for "pages"](https://github.com/semanticClimate/p) that hosts the content of the website. 
+- The repository structure was set up to be prepared for future sub projects of semanticClimate.
+- Therefore there is no relevant content in the repository [semanticclimate.github.io](https://github.com/semanticClimate/semanticClimate.github.io) except for the [`index.html`](https://github.com/semanticClimate/semanticClimate.github.io/blob/main/index.html#L7) that forwards the request to the domain to [a dedicated repository called "p" for "pages"](https://github.com/semanticClimate/p) that hosts the content of the website.
+- This strategy makes it possible to host other web content under the top level domain with the repositories name appending the URL. E.g. `p` is the name of the main site, `docs-experiment` the name of an experiment accessible at https://semanticclimate.github.io/docs-experiment/ and based on the eponymous repo [docs-experiment](https://github.com/semanticClimate/docs-experiment).
+
 
 
