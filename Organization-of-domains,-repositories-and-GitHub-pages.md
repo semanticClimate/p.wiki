@@ -24,7 +24,9 @@ semanticClimate makes use of a GitHub pages to deploy content to the web. This s
 - GitHub Actions is a way to automate operations on the source code in repos.
 - For the main site of semanticClimate we use [a workflow file](https://github.com/semanticClimate/p/blob/main/.github/workflows/build.yml).
 - The configuration in that file first builds the static HTML site with the Node-based generator [11ty](https://www.11ty.dev/) and stores the result in a folder called `_site`.
+- In the next step the contents of this folder are being pushed to the branch `gh-pages` which GitHub uses to deploy the page.
 - In the next step the contents of this folder are being deployed to GitHub webspace under the path `/p`.
+- This action runs whenever someone changes file in the `main` branch of the repo `p`.
 
 
 
